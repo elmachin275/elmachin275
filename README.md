@@ -48,24 +48,24 @@
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=elmachin275&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=es" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmachin275&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
+  <img width="100%" src="profile-summary-card-output/tokyonight/0-profile-details.svg" />
+</p>
+
+<p align="center">
+  <img height="170" src="profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="170" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=elmachin275&theme=tokyonight&hide_border=true&locale=es" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elmachin275&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
 ### 🐍 Mis contribuciones
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake-dark.svg?v=2" />
+    <img alt="snake" src="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake.svg?v=2" />
   </picture>
 </p>
 
