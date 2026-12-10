@@ -1,14 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Javier%20Fernandez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Software&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desarrollo+de+aplicaciones+m%C3%B3viles;Sistemas+web+y+de+escritorio;Asistentes+inteligentes+con+IA" alt="Áreas de trabajo" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desarrollo+de+aplicaciones+m%C3%B3viles;Sistemas+web+y+de+escritorio" alt="Áreas de trabajo" />
 </p>
 
 ---
 
 ### Sobre mí
 
-Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, sistemas web y asistentes inteligentes. Trabajo principalmente con **Python**, **TypeScript** y **C#**.
+Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, sistemas web y de escritorio. Trabajo principalmente con **Python**, **TypeScript** y **C#**.
 
 - Aplicaciones móviles multiplataforma
 - Sistemas de gestión y expedientes
