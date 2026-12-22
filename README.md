@@ -1,13 +1,14 @@
-<img src="assets/encabezado.svg" width="100%" alt="Javier Fernandez, desarrollador de software: aplicaciones móviles, sistemas web y de escritorio" />
+<img src="assets/encabezado.svg" width="100%" alt="Javier Fernandez: sistemas a la medida, software para negocios y apps móviles por hobby" />
 
 ### Sobre mí
 
-Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, sistemas web y de escritorio. Trabajo principalmente con **TypeScript**, **Python** y **C#**.
+Construyo sistemas a la medida: el software se adapta al negocio, no el negocio al software. Trabajo principalmente con **TypeScript**, **C#** y **Python**.
 
-- Aplicaciones móviles multiplataforma con React Native y Expo
-- Sistemas de gestión para negocios: pedidos, inventario, rutas, pagos y reportes
-- Mapas y funciones en tiempo real
-- Asistentes de voz e integración con servicios externos
+- Sistemas de gestión completos: pedidos, inventario, rutas, pagos, facturación y reportes
+- Expedientes, agendas y control de usuarios con roles y permisos
+- Integración con pagos, mapas, WhatsApp y otros servicios
+
+Las apps móviles las hago por hobby.
 
 <img src="assets/divisor.svg" width="100%" alt="" />
 
@@ -30,12 +31,17 @@ También: React Native, Expo, ASP.NET, SQL Server, Leaflet, MapLibre, Playwright
 
 <img src="assets/divisor.svg" width="100%" alt="" />
 
-### Proyectos destacados
+### Sistemas
 
 | Proyecto | Descripción | Tecnología |
 |---|---|---|
 | **Bora Bora Eventos** | Sistema interno para renta de mobiliario: cotizaciones, inventario por sucursal, rutas de entrega en mapa, pagos y reportes | Next.js, Prisma, PostgreSQL |
 | **DoctorNet** | Expediente clínico para consultorios: pacientes, agenda, recetas, recibos y suscripción en línea | C#, ASP.NET, SQL Server, Stripe |
+
+### Por hobby
+
+| Proyecto | Descripción | Tecnología |
+|---|---|---|
 | **RaceTrack** | Registro de recorridos en auto con mapa 3D en vivo, segmentos y tablas de tiempos | React, Node.js, WebSockets, MapLibre |
 | **mony** | Monederos compartidos para metas de grupo (iOS y Android), con historial, votaciones y estado de cuenta | React Native, Expo, Supabase |
 | **Qué hacer en** | Aplicación móvil con mapa de eventos, restaurantes y lugares populares de la ciudad | React Native, Expo, Supabase |
