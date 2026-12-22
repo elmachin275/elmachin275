@@ -17,6 +17,12 @@ Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, 
 
 ---
 
+### Contacto
+
+<a href="mailto:elmachin275@gmail.com"><img src="https://img.shields.io/badge/elmachin275%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo: elmachin275@gmail.com" /></a>
+
+---
+
 ### Tecnologías
 
 | Área | Herramientas |
