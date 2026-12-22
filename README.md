@@ -8,21 +8,25 @@
 
 ### Sobre mí
 
-Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, sistemas web y de escritorio. Trabajo principalmente con **Python**, **TypeScript** y **C#**.
+Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, sistemas web y de escritorio. Trabajo principalmente con **TypeScript**, **Python** y **C#**.
 
-- Aplicaciones móviles multiplataforma
-- Sistemas de gestión y expedientes
+- Aplicaciones móviles multiplataforma con React Native y Expo
+- Sistemas de gestión para negocios: pedidos, inventario, rutas, pagos y reportes
+- Mapas y funciones en tiempo real
 - Asistentes de voz e integración con servicios externos
 
 ---
 
 ### Tecnologías
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,cs,dotnet,html,css&perline=9" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,firebase,androidstudio,apple&perline=7" />
-</p>
+| Área | Herramientas |
+|---|---|
+| **Lenguajes** | <img src="https://skillicons.dev/icons?i=ts,js,python,cs" height="40" alt="Lenguajes" /> |
+| **Web y móvil** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs" height="40" alt="Web y móvil" /> |
+| **Servidor y datos** | <img src="https://skillicons.dev/icons?i=nodejs,dotnet,postgres,prisma,supabase" height="40" alt="Servidor y datos" /> |
+| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="40" alt="Herramientas" /> |
+
+También: React Native, Expo, ASP.NET, SQL Server, Leaflet, MapLibre, Playwright y Stripe.
 
 ---
 
@@ -30,11 +34,14 @@ Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, 
 
 | Proyecto | Descripción | Tecnología |
 |---|---|---|
-| **JARVIS** | Asistente personal por voz: escucha continua, español/inglés, interfaz HUD e integración con Gmail | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| **Qué hacer en** | Aplicación móvil con mapa de eventos, restaurantes y lugares populares de la ciudad | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
-| **mony** | Monederos compartidos para metas de grupo (iOS y Android) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
-| **DoctorNet** | Sistema de expediente clínico | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
-| **Bora Bora Eventos** | Sitio web para eventos | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
+| **Bora Bora Eventos** | Sistema interno para renta de mobiliario: cotizaciones, inventario por sucursal, rutas de entrega en mapa, pagos y reportes | Next.js, Prisma, PostgreSQL |
+| **DoctorNet** | Expediente clínico para consultorios: pacientes, agenda, recetas, recibos y suscripción en línea | C#, ASP.NET, SQL Server, Stripe |
+| **RaceTrack** | Registro de recorridos en auto con mapa 3D en vivo, segmentos y tablas de tiempos | React, Node.js, WebSockets, MapLibre |
+| **mony** | Monederos compartidos para metas de grupo (iOS y Android), con historial, votaciones y estado de cuenta | React Native, Expo, Supabase |
+| **Qué hacer en** | Aplicación móvil con mapa de eventos, restaurantes y lugares populares de la ciudad | React Native, Expo, Supabase |
+| **JARVIS** | Asistente personal por voz para Windows: español e inglés, interfaz HUD, control de aplicaciones y Gmail | Python |
+
+El código de estos proyectos es privado.
 
 ---
 
@@ -42,11 +49,6 @@ Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, 
 
 <p align="center">
   <img width="100%" src="profile-summary-card-output/tokyonight/0-profile-details.svg" />
-</p>
-
-<p align="center">
-  <img height="170" src="profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="170" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
