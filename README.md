@@ -1,4 +1,4 @@
-<img src="assets/encabezado.svg" width="100%" alt="Javier Fernandez: sistemas a la medida, software para negocios y apps móviles por hobby" />
+<img src="assets/encabezado.svg?v=2" width="100%" alt="Javier Fernandez: sistemas a la medida, software para negocios y apps móviles por hobby" />
 
 ### Sobre mí
 
