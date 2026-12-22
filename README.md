@@ -1,10 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Javier%20Fernandez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Software&descAlignY=58&descSize=18" width="100%"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desarrollo+de+aplicaciones+m%C3%B3viles;Sistemas+web+y+de+escritorio" alt="Áreas de trabajo" />
-</p>
-
----
+<img src="assets/encabezado.svg" width="100%" alt="Javier Fernandez, desarrollador de software: aplicaciones móviles, sistemas web y de escritorio" />
 
 ### Sobre mí
 
@@ -15,13 +9,13 @@ Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, 
 - Mapas y funciones en tiempo real
 - Asistentes de voz e integración con servicios externos
 
----
+<img src="assets/divisor.svg" width="100%" alt="" />
 
 ### Contacto
 
 <a href="mailto:elmachin275@gmail.com"><img src="https://img.shields.io/badge/elmachin275%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo: elmachin275@gmail.com" /></a>
 
----
+<img src="assets/divisor.svg" width="100%" alt="" />
 
 ### Tecnologías
 
@@ -34,7 +28,7 @@ Desarrollador de software enfocado en aplicaciones móviles para iOS y Android, 
 
 También: React Native, Expo, ASP.NET, SQL Server, Leaflet, MapLibre, Playwright y Stripe.
 
----
+<img src="assets/divisor.svg" width="100%" alt="" />
 
 ### Proyectos destacados
 
@@ -49,7 +43,7 @@ También: React Native, Expo, ASP.NET, SQL Server, Leaflet, MapLibre, Playwright
 
 El código de estos proyectos es privado.
 
----
+<img src="assets/divisor.svg" width="100%" alt="" />
 
 ### Estadísticas
 
@@ -58,16 +52,16 @@ El código de estos proyectos es privado.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=elmachin275&theme=tokyonight&hide_border=true&locale=es" />
+  <img src="https://streak-stats.demolab.com?user=elmachin275&locale=es&hide_border=true&background=070C14&stroke=1D4A5C&ring=5FE3FF&fire=F2B84B&currStreakNum=FFFFFF&sideNums=5FE3FF&currStreakLabel=F2B84B&sideLabels=5FE3FF&dates=9FB3C8" />
 </p>
 
 ### Contribuciones
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake-dark.svg?v=2" />
-    <img alt="Gráfica de contribuciones" src="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake.svg?v=2" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake-dark.svg?v=3" />
+    <img alt="Gráfica de contribuciones" src="https://raw.githubusercontent.com/elmachin275/elmachin275/output/github-snake.svg?v=3" />
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="assets/pie.svg" width="100%" alt="" />
