@@ -37,15 +37,15 @@ También: React Native, Expo, ASP.NET, SQL Server, Leaflet, MapLibre, Playwright
 |---|---|---|
 | **Bora Bora Eventos** | Sistema interno para renta de mobiliario: cotizaciones, inventario por sucursal, rutas de entrega en mapa, pagos y reportes | Next.js, Prisma, PostgreSQL |
 | **DoctorNet** | Expediente clínico para consultorios: pacientes, agenda, recetas, recibos y suscripción en línea | C#, ASP.NET, SQL Server, Stripe |
+| **JARVIS** | Asistente personal por voz para Windows: español e inglés, interfaz HUD, control de aplicaciones y Gmail | Python |
 
-### Por hobby
+### Apps móviles
 
 | Proyecto | Descripción | Tecnología |
 |---|---|---|
 | **RaceTrack** | Registro de recorridos en auto con mapa 3D en vivo, segmentos y tablas de tiempos | React, Node.js, WebSockets, MapLibre |
 | **mony** | Monederos compartidos para metas de grupo (iOS y Android), con historial, votaciones y estado de cuenta | React Native, Expo, Supabase |
 | **Qué hacer en** | Aplicación móvil con mapa de eventos, restaurantes y lugares populares de la ciudad | React Native, Expo, Supabase |
-| **JARVIS** | Asistente personal por voz para Windows: español e inglés, interfaz HUD, control de aplicaciones y Gmail | Python |
 
 El código de estos proyectos es privado.
 
